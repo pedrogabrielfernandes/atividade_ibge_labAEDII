@@ -10,6 +10,10 @@
 #define CodigoMossoro 2408003
 #define Raio 6371.0
 
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
 int main() {
   Municipio PauDosFerros; // Guarda os dados consultados.
   Municipio Mossoro; // Guarda os dados consultados.
